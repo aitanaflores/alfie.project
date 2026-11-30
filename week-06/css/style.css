@@ -1,0 +1,215 @@
+
+/* =================================
+   COLOR PALETTE
+================================= */
+
+:root {
+    --deep-green: #164A35;
+    --sage-green: #6F9678;
+    --light-green: #DCE9D8;
+    --butter-yellow: #FFF2B8;
+    --cream: #F8F7EF;
+    --dark-text: #263A2E;
+    --white: #FFFFFF;
+}
+
+/* =================================
+   GENERAL WEBSITE STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    line-height: 1.7;
+    background-color: var(--cream);
+    color: var(--dark-text);
+}
+
+header {
+    background-color: var(--light-green);
+    padding: 35px 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: var(--deep-green);
+    margin-bottom: 10px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+section {
+    background-color: var(--light-green);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+}
+
+h2, h3 {
+    color: var(--deep-green);
+    margin-bottom: 12px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+a {
+    transition: 0.3s ease;
+}
+
+/* =================================
+   NAVIGATION STYLE 1: SIMPLE
+================================= */
+
+.nav-simple {
+    background-color: var(--light-green);
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.nav-simple a {
+    color: var(--deep-green);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-left: 4px solid var(--sage-green);
+}
+
+.nav-simple a:hover {
+    background-color: var(--butter-yellow);
+    padding-left: 20px;
+}
+
+/* =================================
+   NAVIGATION STYLE 2: HORIZONTAL
+================================= */
+
+.nav-horizontal {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: var(--deep-green);
+    padding: 18px;
+}
+
+.nav-horizontal a {
+    color: var(--butter-yellow);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 8px;
+}
+
+.nav-horizontal a:hover {
+    background-color: var(--sage-green);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+/* =================================
+   NAVIGATION STYLE 3: CENTERED
+================================= */
+
+.nav-centered {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    background-color: var(--butter-yellow);
+    padding: 22px;
+    border-bottom: 4px solid var(--sage-green);
+}
+
+.nav-centered a {
+    color: var(--deep-green);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: 2px solid var(--sage-green);
+    border-radius: 25px;
+}
+
+.nav-centered a:hover {
+    background-color: var(--deep-green);
+    color: var(--butter-yellow);
+    border-color: var(--deep-green);
+}
+
+/* =================================
+   BUTTONS
+================================= */
+
+button {
+    background-color: var(--sage-green);
+    color: var(--white);
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: var(--deep-green);
+}
+
+/* =================================
+   IMAGES
+================================= */
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background-color: var(--deep-green);
+    color: var(--butter-yellow);
+    text-align: center;
+    padding: 25px;
+    margin-top: 35px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* =================================
+   MOBILE FRIENDLY
+================================= */
+
+@media (max-width: 600px) {
+    main {
+        padding: 12px;
+    }
+
+    .nav-horizontal,
+    .nav-centered {
+        flex-direction: column;
+    }
+
+    .nav-simple {
+        align-items: stretch;
+    }
+}
