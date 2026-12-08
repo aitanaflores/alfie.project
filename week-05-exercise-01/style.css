@@ -1,3 +1,6 @@
+
+/* General Page Styling */
+
 * {
     margin: 0;
     padding: 0;
@@ -22,140 +25,139 @@ body {
 
 h1 {
     font-size: 48px;
-    line-height: 1em;
     font-weight: normal;
     text-align: center;
-    margin-bottom: 16px;
 }
 
 .subtitle {
     text-align: center;
     font-size: 16px;
     color: #6B7280;
-    margin-bottom: 32px;
 }
 
 h2 {
     font-size: 24px;
     font-weight: normal;
-    border-bottom: 1px solid rgba(0, 0, 0, 1);
+    border-bottom: 1px solid black;
     padding-bottom: 8px;
     margin-bottom: 16px;
 }
 
 .button-section {
     padding: 32px;
-    background-color: #ffffff;
-    border: 1px solid rgba(0, 0, 0, 0.25);
-}
-
-.button-section p {
-    font-size: 16px;
-    margin-bottom: 24px;
+    background-color: white;
 }
 
 button {
-    font-family: "Times New Roman", serif;
+    margin-top: 16px;
     font-size: 16px;
     cursor: pointer;
-    border-radius: 0;
 }
 
+
+/* Button 01: Color Fade */
+
 .button-01 {
-    background-color: #0066CC;
-    color: #ffffff;
-    padding: 16px 32px;
-    border: 2px solid #0066CC;
-    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    background-color: #D8B4FE;
+    color: #4C1D95;
+    padding: 12px 24px;
+    border: none;
+    font-family: "Times New Roman", serif;
+    transition: all 0.3s ease;
 }
 
 .button-01:hover {
-    background-color: #ffffff;
-    color: #0066CC;
-    border-color: #0066CC;
+    background-color: #7C3AED;
+    color: white;
 }
 
+
+/* Button 02: Lift and Shadow */
+
 .button-02 {
-    background-color: #0e6027;
-    color: #ffffff;
-    padding: 16px 32px;
-    border: 2px solid #0e6027;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #2563EB;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    font-family: "Times New Roman", serif;
+    transition: all 0.3s ease;
 }
 
 .button-02:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    transform: translateY(-6px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+    background-color: #1D4ED8;
 }
 
+
+/* Button 03: Glow Effect */
+
 .button-03 {
-    background-color: #222222;
-    color: #ffffff;
-    padding: 16px 32px;
-    border: 2px solid #00bfff;
-    box-shadow: 0 0 5px #00bfff;
-    transition: background-color 0.3s ease,
-                box-shadow 0.3s ease,
-                color 0.3s ease;
+    background-color: #EC4899;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    font-family: "Times New Roman", serif;
+    transition: all 0.3s ease;
 }
 
 .button-03:hover {
-    background-color: #00bfff;
-    color: #ffffff;
-    box-shadow: 0 0 10px #00bfff,
-                0 0 20px #00bfff,
-                0 0 40px #00bfff;
+    background-color: #DB2777;
+    box-shadow: 0 0 25px #EC4899;
+    transform: scale(1.08);
 }
 
+
+/* Button 04: Rounded Lift */
+
 .button-04 {
-    background-color: #8e44ad;
-    color: #ffffff;
-    padding: 16px 32px;
-    border: 2px solid #8e44ad;
-    border-radius: 50px;
-    transition: transform 0.3s ease-in-out,
-                box-shadow 0.3s ease-in-out,
-                background-color 0.3s ease;
+    background-color: #059669;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px;
+    font-family: "Times New Roman", serif;
+    transition: all 0.3s ease;
 }
 
 .button-04:hover {
-    background-color: #a569bd;
     transform: translateY(-8px);
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+    background-color: #047857;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
 }
 
+
+/* Button 05: Slice Effect */
+
 .button-05 {
-    background-color: #e67e22;
-    color: #ffffff;
-    padding: 16px 32px;
-    border: 2px solid #e67e22;
-    background-image: linear-gradient(
-        to right,
-        #e67e22 50%,
-        #ffffff 50%
-    );
-    background-size: 200% 100%;
-    background-position: right bottom;
-    transition: all 0.4s ease-in-out;
+    background-color: #F59E0B;
+    color: black;
+    padding: 12px 24px;
+    border: none;
+    font-family: "Times New Roman", serif;
+    transition: all 0.3s ease;
 }
 
 .button-05:hover {
-    background-position: left bottom;
-    color: #ffffff;
-    transform: scale(1.05);
+    transform: skewX(-15deg);
+    background-color: #92400E;
+    color: white;
 }
 
+
+/* Button 06: Flip Effect */
+
 .button-06 {
-    background-color: #16a085;
-    color: #ffffff;
-    padding: 16px 32px;
-    border: 2px solid #16a085;
-    transition: transform 0.6s ease,
-                background-color 0.6s ease;
-    transform-style: preserve-3d;
+    background-color: #1F2937;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    font-family: "Times New Roman", serif;
+    transition: all 0.6s ease;
 }
 
 .button-06:hover {
-    background-color: #3498db;
-    transform: rotateY(180deg);
+    transform: rotateY(360deg);
+    background-color: #7C3AED;
+    color: #FEF08A;
 }
