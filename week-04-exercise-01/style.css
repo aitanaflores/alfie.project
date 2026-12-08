@@ -11,4 +11,14 @@
     border-radius: 8px;
     display: block;
     margin: 0 auto;
+}.screenshot-container {
+    text-align: center;
+    margin: 24px 0;
+}
+
+.screenshot-container img {
+    width: 100%;
+    height: auto;
+    border: 3px solid purple;
+    border-radius: 8px;
 }
