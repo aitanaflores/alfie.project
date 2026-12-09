@@ -78,4 +78,44 @@ main>p {
     font-size: 16px;
     margin-bottom: 0;
     line-height: 1.6;
+}.collection-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    align-items: stretch;
+}
+
+.collection-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #dddddd;
+}
+
+.collection-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.collection-card h2 {
+    font-size: 24px;
+    margin-top: 15px;
+}
+
+.details {
+    color: #666666;
+    font-size: 14px;
+}
+
+.description {
+    line-height: 1.6;
+}
+
+/* Switch to one column on smaller screens */
+@media (max-width: 600px) {
+    .collection-grid {
+        grid-template-columns: 1fr;
+    }
 }
