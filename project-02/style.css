@@ -34,3 +34,8 @@ footer { background: var(--dark-green); color: var(--yellow); text-align: center
 /* Mobile */
 @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } header { flex-direction: column; } nav { justify-content: center; } nav a { padding: 8px 10px; } section, .hero { padding: 22px; } main { margin: 20px auto; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+
+/* Contact portrait */
+.contact-layout { display: grid; grid-template-columns: minmax(0, 280px) minmax(0, 1fr); gap: 32px; align-items: center; }
+.contact-photo { display: block; width: 100%; max-width: 280px; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border: 4px solid var(--dark-green); border-radius: 14px; }
+@media (max-width: 600px) { .contact-layout { grid-template-columns: 1fr; } .contact-photo { margin: 0 auto; } }
